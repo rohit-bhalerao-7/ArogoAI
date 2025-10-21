@@ -1,0 +1,19 @@
+project_id = "fluipjaqhqlkpyxcmouq"
+
+[functions.ai-diagnosis]
+verify_jwt = false
+
+[functions.chat-bot]
+verify_jwt = false
+
+[functions.find-doctors]
+verify_jwt = false
+
+[functions.book-appointment]
+verify_jwt = false
+
+[functions.generate-report]
+verify_jwt = false
+
+[functions.speech-to-text]
+verify_jwt = false
